@@ -19,12 +19,6 @@ state lives in one place. backups are restored, not assumed.
 ```
 
 ```
-
-```
-
----
-
-```
 ## ABOUT
 
 I design, provision, and operate small, boring, reliable systems.
