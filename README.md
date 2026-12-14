@@ -19,10 +19,7 @@ state lives in one place. backups are restored, not assumed.
 ```
 
 ```
-HAMZA SULYMAN
-cloud engineer
 
-systems thinking / reproducibility / operational restraint
 ```
 
 ---
